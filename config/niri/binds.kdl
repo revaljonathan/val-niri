@@ -6,8 +6,7 @@ binds {
     super+Shift+V { toggle-window-floating; }
     // super+Escape allow-inhibiting=false { toggle-keyboard-shortcuts-inhibit; }
 
-    // apps
-    super+Return hotkey-overlay-title="Open a Terminal: kitty" { spawn "kitty"; }
+    super+Return { spawn "kitty"; }
 
     // quickshells
     super+d { spawn "quickshell" "ipc" "call" "launcher" "toggle"; }

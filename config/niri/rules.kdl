@@ -81,7 +81,7 @@ layer-rule {
 layer-rule {
     match namespace="qs-master|qs-calculator|qs-dashboard|qs-monitor|qs-emoji|qs-browse|qs-wall|qs-clipboard|qs-launcher"
     background-effect {
-        blur true
+        blur false
         xray false
     } 
 }

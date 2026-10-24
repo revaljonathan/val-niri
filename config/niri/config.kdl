@@ -1,4 +1,5 @@
 include "~/.config/niri/colors.kdl"
+include "~/.config/niri/env.kdl"
 include "~/.config/niri/inputs.kdl"
 include "~/.config/niri/outputs.kdl"
 include "~/.config/niri/layout.kdl"
@@ -6,12 +7,10 @@ include "~/.config/niri/startup.kdl"
 include "~/.config/niri/rules.kdl"
 include "~/.config/niri/binds.kdl"
 
-prefer-no-csd
-
-// debug {
-//     render-drm-device "/dev/dri/renderD128"
-//     ignore-drm-device "/dev/dri/renderD129"
-// }
+debug {
+    render-drm-device "/dev/dri/renderD129"
+    honor-xdg-activation-with-invalid-serial
+}
 
 hotkey-overlay {
     skip-at-startup
