@@ -1,5 +1,7 @@
 # val-niri
 
+## discontinued, [look here](https://github.com/revaljonathan/carboncopy)
+
 my niri dotfiles
 
 NOTE: iam working on a custom quickshell in separate private repo so this repo might be a bit outdated and something might not work as usual
